@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Growth-Regression-Suite">
+    <listeners>
+        <!--  <listener class-name="org.uncommons.reportng.HTMLReporter" />
+           <listener
+                   class-name="org.uncommons.reportng.JUnitXMLReporter" />
+           <listener
+                   class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" /> -->
+        <listener
+                class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+    </listeners>
+  <!--   <test name="QuizApiTestCases" enabled="true">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.api.GrowthApi.QuizApiTestCases">
+            </class>
+        </classes>
+    </test>
+    <test name="CoinsApiTestCases" enabled="true">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.api.GrowthApi.CoinsApiTestCases">
+            </class>
+        </classes>
+    </test>
+    <test name="GamesApiTestCases" enabled="true">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.api.GrowthApi.GamesApiTestCases">
+            </class>
+        </classes>
+    </test>
+     </test> -->
+    <test name="GrowthTestCases" enabled="true">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+             <methods>
+            <include name="streamsImplementation"></include>
+            </methods>
+            
+            </class>
+        </classes>
+    </test>
+    
+</suite>

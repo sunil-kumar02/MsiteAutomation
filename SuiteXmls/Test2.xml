@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="INTEGRATION_TESTS"   >
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter" />
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter" />
+        <listener class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" />
+        <listener class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+        <listener class-name="com.epam.reportportal.testng.ReportPortalTestNGListener"/>
+    </listeners>
+
+    <!-- ****************************************************************************************************** -->
+
+
+
+    <test name="CheckoutAddressTestCases" enabled="true">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.CheckoutAddressTestCases">
+                <methods>
+                    <include name="Addingaddress"  />
+                    <include name="Addingaddress2"  />
+                    <include name="Addingaddress3"  />
+                    <include name="Addingaddress4"  />
+                    <include name="Addingaddress5"  />
+                    <include name="Addingaddress6"  />
+                    <include name="Addingaddress7"  />
+                    <include name="Addingaddress8"  />
+                    <include name="Addingaddress9"  />
+                    <include name="Addingaddress10"  />
+                    <include name="Addingaddress11"  />
+                    <include name="Addingaddress12"  />
+                    <include name="Addingaddress13"  />
+                    <include name="Addingaddress14"  />
+                    <include name="Addingaddress15"  />
+                    <include name="Addingaddress16"  />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+
+</suite>

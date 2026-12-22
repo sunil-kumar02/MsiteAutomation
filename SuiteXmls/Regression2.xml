@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Regression-Suite" parallel="methods" thread-count="2" >
+	<listeners>
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener
+				class-name="org.uncommons.reportng.JUnitXMLReporter" />
+		<listener
+				class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" />
+		<listener
+				class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+	</listeners>
+
+	<test name="Homepage_Testcase" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.HomePageTestCases">
+				<methods>
+					<exclude name="hpTabs" />
+				</methods>
+
+
+			</class>
+		</classes>
+	</test>
+
+	<test name="CartPage_Testcase" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.CartTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="PdpPage_Testcase" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.PdpPageTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+	<test name="CheckoutPageTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.CheckoutPageTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+	<test name="DODTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.DODTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+	<test name="LoginTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.LoginTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="MyordersTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.MyordersTestCases">
+				<methods>
+					<exclude name = "moOrderOnMyOrderPage" />
+					<exclude name = "moPostShipCancellation" />
+					<exclude name = "moPreShipCancellation" />
+					<exclude name = "moPostDelivered" />
+					<exclude name = "moReplacementPostDelivered" />
+
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="SearchPageTestcases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.SearchPageTestcases">
+
+			</class>
+		</classes>
+	</test>
+
+	<test name="WorkFlowTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.WorkFlowTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="BuyFlowTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.BuyFlowTestCases">
+
+			</class>
+		</classes>
+	</test>
+	<test name="VernacTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.VernacTestCases">
+
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="GrowthTestCases" enabled="false">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+
+			</class>
+		</classes>
+
+	</test>
+
+
+	<test name="CheckoutAddressTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.CheckoutAddressTestCases">
+			</class>
+		</classes>
+	</test>
+
+	<test name="ThankyouPageTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.ThankyouPageTestCases">
+			</class>
+		</classes>
+	</test>
+
+	<test name="ExpressCheckoutTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.ExpressCheckoutTestCases">
+			</class>
+		</classes>
+	</test>
+
+	<test name="CategoryListPageTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.CategoryListPageTestCases">
+			</class>
+		</classes>
+	</test>
+
+	<test name="WishlistTestCases" enabled="true">
+		<classes>
+			<class
+					name="com.snapdeal.qa.integration.testcases.WishlistTestCases">
+			</class>
+		</classes>
+	</test>
+
+
+
+</suite>
+
+

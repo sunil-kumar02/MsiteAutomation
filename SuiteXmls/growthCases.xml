@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Growth-Regression-Suite">
+      <listeners>
+    <!--  <listener class-name="org.uncommons.reportng.HTMLReporter" />
+       <listener
+               class-name="org.uncommons.reportng.JUnitXMLReporter" />
+       <listener
+               class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" /> -->
+       <listener
+               class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+   </listeners>
+<test name="CoinsApiTestCases" enabled="true">
+    <classes>
+        <class name="com.snapdeal.qa.integration.testcases.api.GrowthApi.CoinsApiTestCases">
+        </class>
+    </classes>
+</test>
+<test name="GamesApiTestCases" enabled="true">
+     <classes>
+         <class name="com.snapdeal.qa.integration.testcases.api.GrowthApi.GamesApiTestCases">
+         </class>
+     </classes>
+</test>
+
+<test name="GrowthGameZoneTestCases" enabled="true">
+    <groups>
+        <run>
+            <include name = "gameZone" />
+        </run>
+    </groups>
+     <classes>
+         <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+         </class>
+        </classes>
+    </test>
+<test name="UrgencyTimer" enabled="true">
+    <groups>
+        <run>
+            <include name = "UrgencyTimer" />
+        </run>
+    </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="HomePageSpintheWheel" enabled="true">
+        <groups>
+            <run>
+                <include name = "HomePageSpintheWheel" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="ForceVernac_(obsolete)" enabled="false">
+        <groups>
+            <run>
+                <include name = "ForceVernac" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="ClickToClaim_(obsolete)" enabled="false">
+        <groups>
+            <run>
+                <include name = "ClickToClaim" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="HomeCartNudge" enabled="true">
+        <groups>
+            <run>
+                <include name = "HomeCartNudge" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="OneMinuteDailyDeal" enabled="true">
+        <groups>
+            <run>
+                <include name = "OneMinuteDailyDeal" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="PdpVernacPopup" enabled="true">
+        <groups>
+            <run>
+                <include name = "PdpVernacPopup" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="ScratchCard" enabled="true">
+        <groups>
+            <run>
+                <include name = "ScratchCard" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="ShareAndEarn_(obsolete)" enabled="false">
+        <groups>
+            <run>
+                <include name = "ShareAndEarn" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="PdpGroupBuying_(obsolete)" enabled="false">
+        <groups>
+            <run>
+                <include name = "PdpGroupBuying" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+    <test name="BottomBarRevamp" enabled="true">
+        <groups>
+            <run>
+                <include name = "bottomBar" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+
+
+    <test name="QuizApiTestCases" enabled="true">
+    <classes>
+        <class name="com.snapdeal.qa.integration.testcases.api.GrowthApi.QuizApiTestCases">
+        </class>
+    </classes>
+    </test>
+
+    <test name="QuizUiTestCases" enabled="true">
+        <groups>
+            <run>
+                <include name = "quizUI" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+    
+    <test name="SnapcashVariantsExperiment" enabled="true">
+        <groups>
+            <run>
+                <include name = "SnapcashExperiment" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+    
+     <test name="couponModalExperiment" enabled="true">
+        <groups>
+            <run>
+                <include name = "couponModal" />
+            </run>
+        </groups>
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.GrowthTestCases">
+            </class>
+        </classes>
+    </test>
+    
+</suite>

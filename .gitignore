@@ -1,0 +1,13 @@
+/target/
+/test-output/
+/log/
+.settings/org.eclipse.jdt.core.prefs
+.classpath
+bin/
+jxl.log
+.idea/
+Integration_Suite.iml
+/Report/
+.settings
+.project
+

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="INTEGRATION_TESTS">
+	<listeners>
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener class-name="org.uncommons.reportng.JUnitXMLReporter" />
+<!-- 		<listener class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" /> -->
+		<listener class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+	</listeners>
+
+  	<test name="PdpPage_Testcase" enabled="true"  parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.PdpPageTestCases">
+            	
+            </class>
+        </classes>
+    </test> 
+    
+
+ 	 <!--  <test name="Homepage_Testcase" enabled="true" thread-count="6" parallel="methods" >
+	        <classes>
+	            <class name="com.snapdeal.qa.integration.testcases.HomePageTestCases">
+		             
+				 </class>
+	        </classes>
+	  </test> 
+ 
+		<test name="CartPage_Testcase" enabled="true" thread-count="6" parallel="methods" >
+			<classes>
+				<class name="com.snapdeal.qa.integration.testcases.CartTestCases" >
+					 
+				</class>
+			</classes>
+		</test>
+
+
+
+    <test name="CheckoutPageTestCases" enabled="true" thread-count="6" parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.CheckoutPageTestCases">
+            	
+            </class>
+        </classes>
+    </test> 
+    
+    <test name="DODTestCases" enabled="true" thread-count="6" parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.DODTestCases">
+            	
+            </class>
+        </classes>
+    </test> 
+    
+    <test name="LoginTestCases" enabled="true" thread-count="6" parallel="methods"   >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.LoginTestCases">
+            	
+            </class>
+        </classes>
+    </test> 
+	 
+    
+    
+    <test name="MyordersTestCases" enabled="true" thread-count="6" parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.MyordersTestCases">
+            	<methods>
+            		<exclude name = "checkPostShipCancellation" />
+	            	<exclude name = "checkPreShipCancellation" />
+	            	<exclude name = "returnPostDelivered" />
+	            	<exclude name = "replacementPostDelivered" /> 
+            	</methods>
+            </class>
+        </classes>
+    </test> 
+    
+    
+    <test name="SearchPageTestcases" enabled="true" thread-count="6" parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.SearchPageTestcases">
+            	
+            </class>
+        </classes>
+    </test> 
+    
+ 	<test name="WorkFlowTestCases" enabled="true" thread-count="6" parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.WorkFlowTestCases">
+            	
+            </class>
+        </classes>
+    </test> 
+
+ 
+ <test name="BuyFlowTestCases" enabled="true" thread-count="6" parallel="methods"  >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.BuyFlowTestCases">
+            	
+            </class>
+        </classes>
+    </test>  -->
+ 
+ 
+ 
+ 
+ 
+ 
+  
+</suite>
+
+

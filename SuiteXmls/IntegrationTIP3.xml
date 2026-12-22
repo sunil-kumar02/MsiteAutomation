@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="INTEGRATION_TESTS">
+	<listeners>
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener
+			class-name="org.uncommons.reportng.JUnitXMLReporter" />
+		<listener
+			class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" />
+		<listener
+			class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+	</listeners>
+
+	<test name="Homepage_Testcase" enabled="true">
+		<classes>
+			<class
+				name="com.snapdeal.qa.integration.testcases.HomePageTestCases">
+              <methods>
+        <exclude name="validateDuplicaceyOfFeedProducts" />
+        <exclude name="checkHomePageFeedScrolling" />
+        <exclude name="hpVerifyCategoryNavigationFooter" />
+        <exclude name="hpVerifyCategoryLandingPage" />
+        <exclude name="hpRecentlyViewedProducts" />
+        <exclude name="hpVerifyTabsByTabID" />
+        <exclude name="hpSearchBarContent" />
+        <exclude name="hpVerifyVernacIconOnHP" />
+        <exclude name="hpVerifyTopCategories" />
+        <exclude name="hpTabs" />
+        <exclude name="hpMidCarousel" />
+        <exclude name="hpValidateQuickBuy" />
+      </methods>
+
+
+			</class>
+		</classes>
+	</test>
+
+  
+  
+  <test name="BuyFlowTestCases" enabled="true">
+		<classes>
+			<class
+				name="com.snapdeal.qa.integration.testcases.BuyFlowTestCases">
+        	</class>
+		</classes>
+	</test>
+</suite>
+
+

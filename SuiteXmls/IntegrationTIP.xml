@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="INTEGRATION_TESTS">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+        <listener class-name="com.snapdeal.qa.integration.utils.RetryListenerClass"/>
+        <listener class-name="com.snapdeal.qa.integration.utils.MyTestListenerAdapter"/>
+        <listener class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+        
+    </listeners>
+  
+  
+      <test name="Homepage_Testcase" parallel="methods">
+	        <classes>
+	            <class name="com.snapdeal.qa.integration.testcases.HomePageTestCases"/>
+	        </classes>
+	  </test> 
+ 
+    
+    <test name="PdpPage_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.PdpPageTestCases"/>
+        </classes>
+    </test> 
+    
+    
+    <test name="Myorders_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.MyordersTestCases"/>
+        </classes>
+    </test>  
+
+
+     <test name="SearchPage_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.SearchPageTestcases"/>
+        </classes>
+    </test>
+
+
+    <test name="DOD_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.DODTestCases"/>
+        </classes>
+    </test>
+    
+    
+    <test name="CheckoutPage_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.CheckoutPageTestCases"/>
+        </classes>
+    </test>  
+
+ 
+      <test name="CartPage_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.CartTestCases"/>
+        </classes>
+    </test>  
+
+   
+    <test name="WorkFlow_Testcase" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.WorkFlowTestCases"/>
+        </classes>
+    </test>
+    
+    
+    <test name="Login_TestCases" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.LoginTestCases"/>
+        </classes>
+    </test>
+    
+    
+    
+	<test name="CheckoutApiTestCases" parallel="methods" thread-count="5">
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.api.CheckoutApiTestCases"/>
+        </classes>
+    </test> 
+
+</suite>
+
+

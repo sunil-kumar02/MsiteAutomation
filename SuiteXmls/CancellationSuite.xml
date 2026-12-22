@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="PostOrderCancellation">
+	<listeners>
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener class-name="org.uncommons.reportng.JUnitXMLReporter" />
+<!-- 		<listener class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" /> -->
+		<listener class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+	</listeners>
+
+ 	  
+    
+    
+    <test name="MyordersTestCases" enabled="true" >
+        <classes>
+            <class name="com.snapdeal.qa.integration.testcases.MyordersTestCases">
+            	<methods>
+            		<include name = "moOrderOnMyOrderPage" />
+	            	<include name = "moPostShipCancellation" />
+	            	<include name = "moPreShipCancellation" />
+	            	<include name = "moPostDelivered" />
+	            	<include name = "moReplacementPostDelivered" />
+	            	
+	            	
+	       		     <exclude name="mocheckMyOrders" />
+				     <exclude name="moSubOrders" />
+				     <exclude name="myOrderRecommProdTab" />
+				     <exclude name="moResetPassword" />
+				     <exclude name="moC2P" />
+            	</methods>
+            	
+            </class>
+        </classes>
+    </test> 
+    
+   
+ 
+ 
+ 
+ 
+  
+</suite>
+
+

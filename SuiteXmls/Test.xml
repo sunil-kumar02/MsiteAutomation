@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="INTEGRATION_TESTS"  parallel="methods" thread-count="2" >
+   <listeners>
+	   <listener class-name="org.uncommons.reportng.HTMLReporter" />
+	   <listener class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	   <listener class-name="com.snapdeal.qa.integration.utils.RetryListenerClass" />
+	   <listener class-name="com.snapdeal.qa.integration.testcases.BaseTest" />
+	   <listener class-name="com.epam.reportportal.testng.ReportPortalTestNGListener"/>
+	</listeners>
+
+	<!-- ****************************************************************************************************** -->
+
+
+<!--	<test name="BuyFlowTestCases" enabled="true">-->
+<!--		<classes>-->
+<!--			<class name="com.snapdeal.qa.integration.testcases.BuyFlowTestCases">-->
+<!--				<methods>-->
+
+<!--&lt;!&ndash;					<include name="checkOutViaCard" />&ndash;&gt;-->
+<!--					<include name="checkOutViaPromo" />-->
+
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+
+<!--	<test name="Homepage_Testcase" enabled="true">-->
+<!--		<classes>-->
+<!--			<class name="com.snapdeal.qa.integration.testcases.HomePageTestCases">-->
+<!--				<methods>-->
+
+<!--					<include name="Validatesandeh" />-->
+
+
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+<!--	<test name="PdpPageTestCases" enabled="true">-->
+<!--		<classes>-->
+<!--			<class name="com.snapdeal.qa.integration.testcases.PdpPageTestCases">-->
+<!--				<methods>-->
+<!--					<include name="pdpCheckPincodeFlow" />-->
+<!--					<include name="pdpValidateSellerRatingText" />-->
+<!--					<include name="pdpreviewQuantityOnPdpBuyNow" />-->
+<!--					<include name="pdpCheckExistenceOfBankOffers" />-->
+<!--					<include name="pdpCheckServicibility" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+	<test name="CheckoutAddressTestCases" enabled="true">
+		<classes>
+			<class name="com.snapdeal.qa.integration.testcases.CheckoutAddressTestCases">
+				<methods>
+					<include name="Addingaddress"  />
+<!--					<include name="coaAutoFillAddrsEditAddress" />-->
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+<!--	<test name="WishlistTestCases" enabled="true">-->
+<!--		<classes>-->
+<!--			<class name="com.snapdeal.qa.integration.testcases.WishlistTestCases">-->
+<!--				<methods>-->
+<!--					<include name="validateWishlist" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+<!--	<test name="SearchPageTestcase" enabled="true">-->
+<!--		<classes>-->
+<!--			<class name="com.snapdeal.qa.integration.testcases.SearchPageTestcases">-->
+<!--				<methods>-->
+<!--					<include name="srpAdsVisible" />-->
+<!--					<include name="srpForMultiPageAds" />-->
+<!--					<include name="srpOnSearchQuery" />-->
+<!--					<include name="srpVerifiyFilterFunctionality" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+<!--	<test name="HomePageTestCases" enabled="true">-->
+<!--		<classes>-->
+<!--			<class name="com.snapdeal.qa.integration.testcases.HomePageTestCases">-->
+<!--				<methods>-->
+<!--					<include name="Verify_affinity" />-->
+<!--					<include name="hpVerifyRecentlyViewedWidget" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+</suite>
